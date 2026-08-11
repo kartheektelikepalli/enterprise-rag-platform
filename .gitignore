@@ -216,3 +216,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ============================================================================
+# Enterprise RAG Platform
+# ============================================================================
+
+# Generated corpus (keep directory structure, ignore contents)
+data/raw/*
+!data/raw/.gitkeep
+
+data/parsed/*
+!data/parsed/.gitkeep
+
+data/chunks/*
+!data/chunks/.gitkeep
+
+data/embeddings/*
+!data/embeddings/.gitkeep
+
+data/indexes/*
+!data/indexes/.gitkeep
+
+# Generated logs
+logs/
+
+# IDE
+.vscode/
+.idea/
